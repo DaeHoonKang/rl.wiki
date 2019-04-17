@@ -35,5 +35,16 @@ Instead, it relies on its high quality neural networks to evaluate positions
 ### Deep network architecture
 ![Architecture](https://cdn-images-1.medium.com/max/1200/1*WqwAVtTzYNQnlDEf2iJnsg.png)
 
+The output is feed into a policy head and a value function head
+```
+The policy head composes of a 1×1 convolutional layer output 2 channels. 
+The layer is flatten to a vector of 722 elements followed by a FC layers outputting 362 logits 
+(move to one of the 19×19 possible locations, or pass)
+```
+```
+The value head composes of a 1×1 convolutional layer output a single channel. 
+The layer is flatten to a vector of 361 elements followed by a FC layer outputting 256 elements, 
+then another FC layer to a scalar value followed by tanh (output values between -1, 1)
+```
 ### Reference
 https://deepmind.com/blog/alphago-zero-learning-scratch/
