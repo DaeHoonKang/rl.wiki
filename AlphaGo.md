@@ -31,4 +31,5 @@ The policy network was trained in this way for 10,000 minibatches of 128 games, 
 
 Paper
 https://www.nature.com/articles/nature16961
+
 [PDF](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf)
