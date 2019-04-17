@@ -28,4 +28,7 @@ Instead, it relies on its high quality neural networks to evaluate positions
 ```
 알파고 제로는 rollouts를 사용하지 않고, 오로지 신경망으로만 현재 수를 평가했다
 
+### Training
+![Training](https://cdn-images-1.medium.com/max/1200/1*ybIwvbV7fgMn955iV86OXg.png)
+
 https://deepmind.com/blog/alphago-zero-learning-scratch/
