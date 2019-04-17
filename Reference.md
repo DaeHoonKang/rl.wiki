@@ -12,4 +12,4 @@ open haxagon - https://github.com/Innixma/dex
 
 https://github.com/chainer/chainerrl
 
-A flexilble, high-performance distributed framework - ttps://github.com/ray-project/ray
+A flexilble, high-performance distributed framework - https://github.com/ray-project/ray
