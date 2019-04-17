@@ -3,3 +3,27 @@
 사람의 데이터(기보)를 사용하지 않고 오로지 강화학습을 사용해서 개발
 
 나중에 Go외에도 체스와 장기를 포함한 알파 제로버전 개발
+
+## differs from previous versions(AlphaGo)
+
+```
+AlphaGo Zero only uses the black and white stones from the Go board as its input, 
+whereas previous versions of AlphaGo included a small number of hand-engineered features
+```
+알파고제로는 바둑판의 흑백돌만 강화학습에 사용됨
+
+알파고는 hand-engineered된 작은 숫자로된 features를 사용
+
+```
+It uses one neural network rather than two. 
+Earlier versions of AlphaGo used a “policy network” to select the next move to play 
+and a ”value network” to predict the winner of the game from each position. 
+These are combined in AlphaGo Zero, allowing it to be trained and evaluated more efficiently
+```
+알파고 제로는 하나의 신경망만 사용
+
+```
+AlphaGo Zero does not use “rollouts” - fast, random games used by other Go programs to predict which player will win from the current board position. 
+Instead, it relies on its high quality neural networks to evaluate positions
+```
+알파고 제로는 rollouts를 사용하지 않고, 오로지 신경망으로만 현재 수를 평가했다
