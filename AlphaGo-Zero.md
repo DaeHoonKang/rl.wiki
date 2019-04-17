@@ -31,4 +31,9 @@ Instead, it relies on its high quality neural networks to evaluate positions
 ### Training
 ![Training](https://cdn-images-1.medium.com/max/1200/1*ybIwvbV7fgMn955iV86OXg.png)
 
+
+### Deep network architecture
+![Architecture](https://cdn-images-1.medium.com/max/1200/1*WqwAVtTzYNQnlDEf2iJnsg.png)
+
+### Reference
 https://deepmind.com/blog/alphago-zero-learning-scratch/
