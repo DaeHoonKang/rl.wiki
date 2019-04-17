@@ -27,3 +27,5 @@ AlphaGo Zero does not use “rollouts” - fast, random games used by other Go p
 Instead, it relies on its high quality neural networks to evaluate positions
 ```
 알파고 제로는 rollouts를 사용하지 않고, 오로지 신경망으로만 현재 수를 평가했다
+
+https://deepmind.com/blog/alphago-zero-learning-scratch/
