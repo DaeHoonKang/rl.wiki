@@ -10,7 +10,7 @@
 AlphaGo Zero only uses the black and white stones from the Go board as its input, 
 whereas previous versions of AlphaGo included a small number of hand-engineered features
 ```
-알파고제로는 바둑판의 흑백돌만 강화학습에 사용됨
+알파고제로는 바둑판의 흑,백돌의 데이터만 가지고 강화학습에 사용됨
 
 알파고는 hand-engineered된 작은 숫자로된 features를 사용
 
