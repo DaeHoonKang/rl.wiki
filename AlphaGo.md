@@ -29,7 +29,8 @@ The policy network was trained in this way for 10,000 minibatches of 128 games, 
 ```
 하루에 50개의 CPU를 이용하여 128바둑 게임 데이터에서 10000 크기의 Minibatch로 Policy 네트워크를 트레이닝 시켰다고 함
 
-Paper
+## Paper
+
 https://www.nature.com/articles/nature16961
 
 [PDF](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf)
