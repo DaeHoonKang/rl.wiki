@@ -10,7 +10,7 @@ open haxagon - https://github.com/Innixma/dex
 
 ### Deep reinforcement learning libary
 
-https://github.com/chainer/chainerrl
+ChainerRL - https://github.com/chainer/chainerrl
 
 A flexilble, high-performance distributed framework - https://github.com/ray-project/ray
 
