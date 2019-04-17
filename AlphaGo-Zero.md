@@ -12,7 +12,7 @@ whereas previous versions of AlphaGo included a small number of hand-engineered 
 ```
 알파고제로는 바둑판의 흑,백돌의 데이터만 가지고 강화학습에 사용됨
 
-알파고는 hand-engineered된 작은 숫자로된 features를 사용
+알파고는 hand-engineered된 작은 숫자들이 있는 features를 사용
 
 ```
 It uses one neural network rather than two. 
