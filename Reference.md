@@ -20,3 +20,11 @@ A flexilble, high-performance distributed framework - https://github.com/ray-pro
 ### Policy Gradient
 
 Policy Gradient - https://lilianweng.github.io/lil-log/2018/04/08/policy-gradient-algorithms.html
+
+***
+
+### Hyperparameter Tuning
+
+https://bair.berkeley.edu/blog/2017/09/12/learning-to-optimize-with-rl/
+
+***
