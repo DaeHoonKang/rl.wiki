@@ -28,3 +28,8 @@ Policy Gradient - https://lilianweng.github.io/lil-log/2018/04/08/policy-gradien
 https://bair.berkeley.edu/blog/2017/09/12/learning-to-optimize-with-rl/
 
 ***
+
+### Libary
+1. Amazon SageMaker - https://github.com/aws/sagemaker-python-sdk#sagemaker-automatic-model-tuning
+1. Coach - https://nervanasystems.github.io/coach/
+1. Ray project - https://github.com/ray-project/ray
